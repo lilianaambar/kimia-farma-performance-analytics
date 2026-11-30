@@ -196,4 +196,4 @@ kimia-farma-performance-analytics/
 
 **Ambarwati Liliana Ayu** — Big Data Analyst Intern, Kimia Farma × Rakamin Academy
 
-[LinkedIn]www.linkedin.com/in/ambarwati-liliana-ayu · [GitHub]https://github.com/lilianaambar
+[LinkedIn](https://www.linkedin.com/in/ambarwati-liliana-ayu) · [GitHub](https://github.com/lilianaambar)
