@@ -6,7 +6,7 @@
 
 | 📊 Dashboard | 🎥 Video Presentasi | 📑 Slide |
 |---|---|---|
-| [Looker Studio](LINK_DASHBOARD) | [YouTube / Drive](LINK_VIDEO) | [Google Slides](LINK_PPT) |
+| [Looker Studio](https://datastudio.google.com/reporting/806cbd52-d10a-49ff-b712-970f489c4ddf) | [YouTube / Drive](LINK_VIDEO) | [Google Slides](LINK_PPT) |
 
 ---
 
@@ -146,15 +146,29 @@ nett_profit = nett_sales × persentase_gross_laba
 - Pendapatan **relatif stagnan** di kisaran Rp 80 miliar/tahun, dengan puncak pada 2022.
 - **Margin nett profit ≈ 28,4%** dari nett sales.
 
-<!-- Insight & rekomendasi lengkap ditambahkan setelah dashboard selesai -->
+### 💡 Insight Utama
+1. **Pendapatan stagnan** di ±Rp80 miliar/tahun (2020–2023), dengan margin nett profit stabil di **28,4%**.
+2. **Produktivitas per cabang seragam** (±390 transaksi/cabang). Jawa Barat unggul (29,6% transaksi) karena memiliki 510 cabang, bukan karena cabangnya lebih produktif.
+3. **Obat > Rp500 ribu** mencakup 52% transaksi, tetapi menyumbang **80% profit**.
+4. **Rating cabang tidak berkorelasi** dengan rating transaksi (r = 0,02). Ada 96 cabang berating 5.0 yang rating transaksinya hanya ±3,9.
+
+### 🎯 Rekomendasi
+1. **Ekspansi cabang** ke provinsi yang belum terjangkau (Lampung, Bengkulu, Sulawesi Barat) dan provinsi dengan cabang sedikit.
+2. **Jaga ketersediaan obat premium** (> Rp500 ribu) dan tinjau kebijakan diskon pada segmen ini.
+3. **Audit layanan** di 5 cabang dengan kesenjangan rating terbesar: Tarakan, Batam, Tomohon, Pangkalpinang, Mataram.
+4. Ganti diskon merata dengan **program loyalitas** untuk 42% pelanggan yang berbelanja ulang.
 
 ---
 
 ## 📊 Dashboard
 
-![Dashboard Kimia Farma](assets/dashboard.png)
+🔗 **[Buka dashboard interaktif](https://datastudio.google.com/reporting/806cbd52-d10a-49ff-b712-970f489c4ddf)**
 
-🔗 **[Buka dashboard interaktif](LINK_DASHBOARD)**
+### Halaman 1: Overview
+![Dashboard Overview](assets/dashboard.png)
+
+### Halaman 2: Analisis Eksploratif
+![Dashboard Eksploratif](assets/dashboard_eksploratif.png)
 
 Komponen: judul, summary (KPI), filter control, snapshot data, perbandingan pendapatan tahunan, Top 10 total transaksi & nett sales per provinsi, Top 5 cabang dengan rating cabang tertinggi namun rating transaksi terendah, geo map total profit per provinsi, serta analisis eksploratif tambahan.
 
