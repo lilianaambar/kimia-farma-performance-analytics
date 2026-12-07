@@ -2,7 +2,7 @@
 
 > Evaluasi kinerja bisnis Kimia Farma selama 4 tahun (2020–2023) menggunakan **Google BigQuery** untuk pengolahan data dan **Google Looker Studio** untuk dashboard interaktif.
 >
-> *Project-Based Internship: Big Data Analyst — Kimia Farma × Rakamin Academy*
+> *Project-Based Internship: Big Data Analytics — Kimia Farma × Rakamin Academy*
 
 | 📊 Dashboard | 🎥 Video Presentasi | 📑 Slide |
 |---|---|---|
@@ -209,6 +209,6 @@ kimia-farma-performance-analytics/
 
 ## 👤 Author
 
-**Ambarwati Liliana Ayu** — Big Data Analyst Intern, Kimia Farma × Rakamin Academy
+**Ambarwati Liliana Ayu** — Big Data Analytics Intern, Kimia Farma × Rakamin Academy
 
 [LinkedIn](https://www.linkedin.com/in/ambarwati-liliana-ayu) · [GitHub](https://github.com/lilianaambar)
