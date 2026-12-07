@@ -184,7 +184,8 @@ kimia-farma-performance-analytics/
 │   ├── 02_create_kf_analisa.sql      # Pembuatan tabel analisa
 │   └── 03_validation_kf_analisa.sql  # Validasi tabel analisa
 └── assets/
-    └── dashboard.png                 # Screenshot dashboard
+    ├── dashboard.png                 # Screenshot dashboard (Overview)
+    └── dashboard_eksploratif.png     # Screenshot dashboard (Analisis Eksploratif)
 ```
 
 ---
