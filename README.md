@@ -17,7 +17,7 @@
 4. [Alur Kerja](#-alur-kerja)
 5. [Data Quality Check](#-data-quality-check)
 6. [Tabel Analisa & Logika Bisnis](#-tabel-analisa--logika-bisnis)
-7. [Ringkasan Hasil](#-ringkasan-hasil)
+7. [Ringkasan Hasil, Insight & Rekomendasi](#-ringkasan-hasil-insight--rekomendasi)
 8. [Dashboard](#-dashboard)
 9. [Struktur Repository](#-struktur-repository)
 10. [Cara Menjalankan Ulang](#-cara-menjalankan-ulang)
@@ -133,7 +133,7 @@ nett_profit = nett_sales × persentase_gross_laba
 
 ---
 
-## 📈 Ringkasan Hasil
+## 📈 Ringkasan Hasil, Insight & Rekomendasi
 
 | Tahun | Transaksi | Nett Sales (Rp) | Nett Profit (Rp) | Pertumbuhan Sales |
 |---|---:|---:|---:|---:|
