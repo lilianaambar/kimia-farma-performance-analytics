@@ -6,7 +6,7 @@
 
 | 📊 Dashboard | 🎥 Video Presentasi | 📑 Slide |
 |---|---|---|
-| [Looker Studio](https://datastudio.google.com/reporting/806cbd52-d10a-49ff-b712-970f489c4ddf) | [YouTube](https://youtu.be/Bsc-q84A8OQ) | [Google Slides](https://canva.link/7l215sbxbgp2ss4) |
+| [Looker Studio](https://datastudio.google.com/reporting/806cbd52-d10a-49ff-b712-970f489c4ddf) | [YouTube](https://youtu.be/Bsc-q84A8OQ) | [PPT](https://canva.link/7l215sbxbgp2ss4) |
 
 ---
 
